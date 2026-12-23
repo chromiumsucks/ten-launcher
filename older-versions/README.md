@@ -6,6 +6,7 @@ Android won't install an older version over a newer one. You'd have to uninstall
 
 | Version | What was new | Download |
 |---|---|---|
+| 0.15 | New version numbers | [Download](https://github.com/chromiumsucks/ten-launcher/raw/main/older-versions/0.15/Ten-Launcher.apk) |
 | 0.14 | Island step added to the first-time setup | [Download](https://github.com/chromiumsucks/ten-launcher/raw/main/older-versions/0.14/Ten-Launcher.apk) |
 | 0.13 | Island that grows out of the camera notch | [Download](https://github.com/chromiumsucks/ten-launcher/raw/main/older-versions/0.13/Ten-Launcher.apk) |
 | 0.12 | First-time setup and Ten Settings | [Download](https://github.com/chromiumsucks/ten-launcher/raw/main/older-versions/0.12/Ten-Launcher.apk) |
