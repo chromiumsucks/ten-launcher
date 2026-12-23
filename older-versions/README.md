@@ -6,6 +6,7 @@ Android won't install an older version over a newer one. You'd have to uninstall
 
 | Version | What was new | Download |
 |---|---|---|
+| 0.17 | Liquid glass notch, notch matching, fuller setup and factory reset | [Download](https://github.com/chromiumsucks/ten-launcher/raw/main/older-versions/0.17/Ten-Launcher.apk) |
 | 0.16 | Assistant grows out of the notch (the notch shape was wrong, fixed in 0.17) | [Download](https://github.com/chromiumsucks/ten-launcher/raw/main/older-versions/0.16/Ten-Launcher.apk) |
 | 0.15 | New version numbers | [Download](https://github.com/chromiumsucks/ten-launcher/raw/main/older-versions/0.15/Ten-Launcher.apk) |
 | 0.14 | Island step added to the first-time setup | [Download](https://github.com/chromiumsucks/ten-launcher/raw/main/older-versions/0.14/Ten-Launcher.apk) |
